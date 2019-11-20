@@ -10,4 +10,4 @@ Whether you are searching for cards to open doors, log onto computer networks, a
 
 Source: [Custom Card Canada](https://customcardcanada.com/products/hid-proximity-cards-access-cards)
 
-Related Post: [Prox Card](https://www.launchora.com/story/shop-our-high-performance-hid-cards)
+Related Post: [Prox Card](https://github.com/Jessica234/Find-standard-custom-prox-cards/wiki/Find-standard-custom-Prox-Cards)
